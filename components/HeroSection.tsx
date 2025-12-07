@@ -1,7 +1,29 @@
+'use client';
+
 import Image from 'next/image';
 import { Smartphone } from 'lucide-react';
+import { useState, useEffect } from 'react';
+
+const screenshots = [
+  { src: '/Sources/Home Page.png', alt: 'Home Page' },
+  { src: '/Sources/Sign In.png', alt: 'Sign In' },
+  { src: '/Sources/Register.png', alt: 'Register' },
+  { src: '/Sources/Request Document.png', alt: 'Request Document' },
+  { src: '/Sources/Report a Problem - Location Dropdown.png', alt: 'Report a Problem' },
+  { src: '/Sources/Citizens Guide.png', alt: 'Citizens Guide' },
+];
 
 export default function HeroSection() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % screenshots.length);
+    }, 3000); // Change image every 3 seconds
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section id="home" className="pt-24 pb-16 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
@@ -23,14 +45,20 @@ export default function HeroSection() {
                     
                     {/* Screen Content */}
                     <div className="relative bg-white rounded-[1.8rem] overflow-hidden">
-                      <Image
-                        src="/Sources/Home Page.png"
-                        alt="Sta. Mesa 587 Connect App"
-                        width={280}
-                        height={580}
-                        className="w-full h-auto"
-                        priority
-                      />
+                      <div className="relative flex transition-transform duration-700 ease-in-out" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
+                        {screenshots.map((screenshot, index) => (
+                          <div key={screenshot.src} className="min-w-full">
+                            <Image
+                              src={screenshot.src}
+                              alt={screenshot.alt}
+                              width={280}
+                              height={580}
+                              className="w-full h-auto"
+                              priority={index === 0}
+                            />
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
