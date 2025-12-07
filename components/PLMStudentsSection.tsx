@@ -54,16 +54,19 @@ export default function PLMStudentsSection() {
                   This centralized digital platform promotes transparency and empowerment, placing essential public services 
                   and information directly into the hands of residents.
                 </p>
-                <div className="pt-4 border-t border-gray-200">
-                  <p className="text-sm text-gray-600">
-                    In collaboration with Barangay 587, Sta. Mesa, Manila
+                <div className="pt-6 mt-6 border-t border-gray-200">
+                  <p className="text-lg font-semibold text-primary mb-3">
+                  Development Team - Jack of All Scripts
+                  </p>
+                  <p className="text-gray-600">
+                  Aliswag • Camacho • Del Rosario • Iwag
                   </p>
                 </div>
+                </div>
+              </div>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
+            </div>
+          </section>
+          );
+        }

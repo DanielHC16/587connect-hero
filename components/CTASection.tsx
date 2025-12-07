@@ -8,7 +8,7 @@ export default function CTASection() {
           Ready to Experience Better Barangay Services?
         </h2>
         <p className="text-lg sm:text-xl text-white/90 mb-10 leading-relaxed">
-          Join thousands of residents already using Sta. Mesa 587 Connect for faster, easier access to barangay services.
+          Download or visit Sta. Mesa 587 Connect for faster, easier access to barangay services.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

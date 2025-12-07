@@ -39,11 +39,11 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone size={18} className="flex-shrink-0" />
-                <p>(02) 8123-4567</p>
+                <p>(+63) 995 4646 748</p>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail size={18} className="flex-shrink-0" />
-                <p>barangay587@manila.gov.ph</p>
+                <p>abs.brgy587@gmail.com</p>
               </div>
             </div>
           </div>
@@ -68,14 +68,22 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/privacy" className="hover:text-accent transition-colors duration-200">
-                  Privacy Policy
-                </Link>
+                <a 
+                  href="https://www.facebook.com/groups/730803465607410" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="hover:text-accent transition-colors duration-200"
+                >
+                  Facebook
+                </a>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-accent transition-colors duration-200">
-                  Terms of Service
-                </Link>
+                <a 
+                  href="mailto:abs.brgy587@gmail.com"
+                  className="hover:text-accent transition-colors duration-200"
+                >
+                  Contact
+                </a>
               </li>
             </ul>
           </div>
