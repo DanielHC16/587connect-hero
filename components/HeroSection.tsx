@@ -1,16 +1,16 @@
 'use client';
 
 import Image from 'next/image';
-import { Smartphone } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
 const screenshots = [
-  { src: '/Sources/Home Page.png', alt: 'Home Page' },
-  { src: '/Sources/Sign In.png', alt: 'Sign In' },
-  { src: '/Sources/Register.png', alt: 'Register' },
-  { src: '/Sources/Request Document.png', alt: 'Request Document' },
-  { src: '/Sources/Report a Problem - Location Dropdown.png', alt: 'Report a Problem' },
-  { src: '/Sources/Citizens Guide.png', alt: 'Citizens Guide' },
+  { src: '/Sources/slide-1.jpg', alt: 'App Screenshot 1' },
+  { src: '/Sources/slide-2.jpg', alt: 'App Screenshot 2' },
+  { src: '/Sources/slide-3.jpg', alt: 'App Screenshot 3' },
+  { src: '/Sources/slide-4.jpg', alt: 'App Screenshot 4' },
+  { src: '/Sources/slide-5.jpg', alt: 'App Screenshot 5' },
+  { src: '/Sources/slide-6.jpg', alt: 'App Screenshot 6' },
 ];
 
 export default function HeroSection() {
@@ -122,14 +122,21 @@ export default function HeroSection() {
             </div>
             
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-3 pt-4">
-              <button className="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-dark transition-all duration-200 shadow-md hover:shadow-lg">
-                <Smartphone size={20} />
-                <span>Download App</span>
-              </button>
-              <button className="flex items-center justify-center space-x-2 bg-white border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-all duration-200">
-                <span>Scan QR Code</span>
-              </button>
+            <div className="flex flex-col gap-4 pt-4">
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a
+                  href="https://587-connect.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-dark transition-all duration-200 shadow-md hover:shadow-lg"
+                >
+                  <ExternalLink size={20} />
+                  <span>Use Now</span>
+                </a>
+              </div>
+              <p className="text-xs text-gray-500">
+                A dedicated admin panel for barangay staff is also available for managing services and records.
+              </p>
             </div>
           </div>
         </div>

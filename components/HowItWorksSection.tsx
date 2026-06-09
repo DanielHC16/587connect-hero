@@ -68,7 +68,7 @@ export default function HowItWorksSection() {
               <div className="w-48 h-96 mx-auto bg-gray-900 rounded-[2rem] p-2 shadow-2xl">
                 <div className="bg-white rounded-[1.5rem] overflow-hidden h-full">
                   <Image
-                    src="/Sources/Home Page.png"
+                    src="/Sources/access-services.jpg"
                     alt="Access Services"
                     width={200}
                     height={400}

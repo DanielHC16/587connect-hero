@@ -45,9 +45,14 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <button className="bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary-dark transition-colors duration-200 shadow-md">
-              Download App
-            </button>
+            <a
+              href="https://587-connect.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary-dark transition-colors duration-200 shadow-md"
+            >
+              Use Now
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -74,9 +79,14 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
-              <button className="bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary-dark transition-colors duration-200 shadow-md mt-2">
-                Download App
-              </button>
+              <a
+                href="https://587-connect.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary-dark transition-colors duration-200 shadow-md mt-2 text-center"
+              >
+                Use Now
+              </a>
             </div>
           </div>
         )}

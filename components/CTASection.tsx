@@ -1,4 +1,4 @@
-import { Smartphone } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 
 export default function CTASection() {
   return (
@@ -8,17 +8,19 @@ export default function CTASection() {
           Ready to Experience Better Barangay Services?
         </h2>
         <p className="text-lg sm:text-xl text-white/90 mb-10 leading-relaxed">
-          Download or visit Sta. Mesa 587 Connect for faster, easier access to barangay services.
+          Sta. Mesa 587 Connect is a Progressive Web App — no download needed. Open it directly from your browser, anytime, anywhere.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <button className="flex items-center justify-center space-x-3 bg-white text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition-all duration-200 shadow-lg hover:shadow-xl">
-            <Smartphone size={24} />
-            <span>Download Now</span>
-          </button>
-          <button className="flex items-center justify-center space-x-3 bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-primary transition-all duration-200">
-            <span>Learn More</span>
-          </button>
+          <a
+            href="https://587-connect.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center space-x-3 bg-white text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition-all duration-200 shadow-lg hover:shadow-xl"
+          >
+            <ExternalLink size={24} />
+            <span>Use Now</span>
+          </a>
         </div>
       </div>
     </section>

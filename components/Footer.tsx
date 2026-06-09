@@ -45,6 +45,15 @@ export default function Footer() {
                 <Mail size={18} className="flex-shrink-0" />
                 <p>abs.brgy587@gmail.com</p>
               </div>
+              <div className="flex items-center space-x-3">
+                <Mail size={18} className="flex-shrink-0" />
+                <p>
+                  <a href="mailto:danielcamacho0416@gmail.com" className="hover:text-accent transition-colors duration-200">
+                    danielcamacho0416@gmail.com
+                  </a>{' '}
+                  <span className="text-white/50">(Developer)</span>
+                </p>
+              </div>
             </div>
           </div>
 
